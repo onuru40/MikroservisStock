@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/ApiGateWay/" />
+  <Folder Name="/Frontends/" />
+  <Folder Name="/IdentityServer/" />
+  <Folder Name="/Services/">
+    <Project Path="Services/MikroservisStock.Catalog/MikroservisStock.Catalog.csproj" />
+    <Project Path="Services/MikroservisStock.Discount/MikroservisStock.Discount.csproj" Id="a00f327d-a61c-44f7-aca0-0808fc5549dc" />
+  </Folder>
+</Solution>
